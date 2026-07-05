@@ -1,0 +1,30 @@
+.container{
+    border:10px;
+    margin:30px;
+    size:50px
+}
+
+button{
+    background-color: #4CAF50;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 30%;
+    border-radius:30px
+}
+
+button:hover{
+    transition:2.0s;
+    background-color: #c7a7bc;
+}
+
+h1{
+    color:rgb(23, 61, 103);
+}
+.photo{
+    margin: 10px;
+    border-radius: 10%;
+    width: 150px;
+    
+}
